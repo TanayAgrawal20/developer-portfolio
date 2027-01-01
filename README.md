@@ -1,20 +1,27 @@
 # Tanay Agrawal Portfolio
 
-A static, responsive portfolio built with HTML, CSS and vanilla JavaScript. It includes the interactive 3D canvas, project filters, case studies and mobile navigation.
+A recruiter-focused, responsive portfolio built with HTML, CSS and vanilla JavaScript.
 
 ## Run locally
-1. Extract this ZIP and open the Tanay-Portfolio folder in VS Code.
-2. Open index.html directly in a browser, or install the Live Server extension and select Open with Live Server.
-3. For an alternative local server, run python -m http.server 8000 from this folder and open http://localhost:8000.
+1. Extract the ZIP and open the Tanay-Portfolio folder in VS Code.
+2. Open index.html in your browser, or launch it using VS Code Live Server.
+3. No npm install, backend, API key or build step is required.
 
-No npm install, Node backend, API key or build step is required.
+## Update
+- index.html: introduction, education, credentials, contact links and flagship project.
+- style.css: colors, layout, responsive breakpoints and animations.
+- script.js: project data, case studies, skills, contribution links and interactive 3D canvas.
+- assets/tanay-agrawal.webp: professional portrait.
+- assets/Tanay-Agrawal-Resume.pdf: draft resume; review and replace it with your official resume before publishing.
+- Review the certifications and add their authentic credential links when available.
 
-## Edit
-- index.html: profile, education, contact links, section ordering and flagship project.
-- style.css: visual design, colors, animations, and responsive breakpoints.
-- script.js: project data, case study content, open-source pull requests, skills, filters, and the interactive 3D canvas.
+## Update your existing Vercel deployment
+Copy the contents of this folder (including assets/) into the root of your existing GitHub portfolio project. Review any local changes with git diff before committing.
 
-## Deploy
-Push the contents of this folder to your own GitHub repository. For static hosting (for example Vercel), select the project folder as the root, use a static/no-framework preset, and leave the build command empty. Serve the directory containing index.html.
+```sh
+git add index.html style.css script.js README.md assets/
+git commit -m "Update portfolio with portrait and credentials"
+git push
+```
 
-This standalone export matches the portfolio source at commit 2bcf364c3daa1e5c98a907e2a880a0af2b520d34, with this guide added. Changes to your local copy do not automatically sync to the ChatGPT-hosted Site.
+Vercel will redeploy if Git integration is enabled. The updated files build on the earlier standalone source export, not a fresh checkout of your live GitHub repository.
